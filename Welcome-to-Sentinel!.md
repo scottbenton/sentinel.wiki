@@ -25,7 +25,9 @@ There are simply too many pages of information to read through for a small team 
 
 ### Automate
 
-We should do the above for them whenever possible, using AI. We should try our best to be clear though whenever AI is used that it is not a perfect system. Some examples of useful GenAI integrations would be creating automatic descriptions of new documents uploaded and automatically adding topic tags to meetings, 
+Through web scraping we can automate the step of searching these websites for new meetings. We can grab the related documents, find the date (and hopefully the time), and add them to the database automatically.
+
+In addition, we should seek to parse the contents of these meetings using AI whenever possible. Some examples of useful AI integrations would be creating automatic descriptions of new documents uploaded and automatically adding topic tags to meetings. We should also try our best to be clear wherever AI is used that it is not a perfect system, that it often makes mistakes, and that users should confirm its conclusions by reading the source material.
 
 ### Notify
 
